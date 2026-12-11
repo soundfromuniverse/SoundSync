@@ -1,0 +1,2 @@
+# SoundSync
+Server audio App
